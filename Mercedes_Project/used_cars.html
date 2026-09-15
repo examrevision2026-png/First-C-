@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<head>
+  <title>
+    Mercedes-Benz | E-Class
+  </title>  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="logo2.png">
+</head>
+<body>
+
+     <nav class="navbar">
+    <ul>
+       <li><a href="contact.html"> Contact</a></li>
+       <li><a href="index2.html"> Home</a></li>
+       <li><a href="c-lass.html"> S-class</a></li>
+      
+       
+      
+    </ul>
+  </nav>
+<div class="reveal-container">
+<h1 class="rising-text">
+    E-CLASS
+</h1>
+</div>
+<div class="thumb">
+<img src="red.png">
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<h2>
+    The Mercedes-Benz E-Class is a premium executive<br> vehicle renowned for its blend of luxury,<br> cutting-edge technology, and legendary comfort. <br>Available in saloon and estate body styles,<br> it sits perfectly between the smaller<br> C-Class and the flagship S-Class.<br> It is highly favored for long-distance cruising and executive transport.
+</h2>
+
+<div class="in">
+<img src="interior..jpg">
+</div>
+</body>
+
+
+<style>
+body {
+    background-color: rgb(0, 0, 0);
+}
+
+h1 {
+    text-align: center;
+    color: rgb(250, 219, 219);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 150px;
+}
+
+.navbar ul {
+        list-style-type: none;
+        background-color: rgb(108, 10, 10);
+        width: 100%;
+        padding: 0px;
+        margin-top: 0px;
+        position: fixed;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        margin-left: -10px;
+        
+        
+
+    }
+
+    .navbar a {
+      color: rgb(240, 235, 235);
+      text-decoration: none;
+      padding: 15px;
+      display: block;
+      text-align: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-weight: bold;
+      
+    }
+
+    .navbar a:hover {
+      background-color: rgb(200, 9, 9);
+      transition: 0.1s;
+    }
+    
+    .navbar li {
+      float: left;
+      
+    }
+
+    .thumb img {
+        opacity: 70%;
+        margin-top: -420px;
+        text-align: center;
+        height: 70%;
+        width: 70%;
+        margin-left: 150px;
+        transition: 0.9s;
+        
+             
+    }
+
+    .thumb img:hover{
+        height: 71%;
+        width: 71%;
+    }
+
+    /* 1. The Masking Container */
+.reveal-container {
+  overflow: hidden;         /* Hides the text while it is "below" the line */
+  display: inline-block;    /* Fits the box snugly around the text width */
+}
+
+/* 2. The Text Element */
+.rising-text {
+  text-align: center;
+    color: rgb(250, 219, 219);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 150px;
+  display: block;
+  margin-left: 500px;
+  text-shadow: 15px 50px 50px rgb(255, 0, 0);
+  width: 53%;
+  border-right-width: 80px;
+  border-style: solid;
+  border-color: black;
+  transition: 0.8s;
+  
+  /* Bind the animation */
+  animation: riseUp 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+
+
+/* 3. The Animation Keyframes */
+@keyframes riseUp {
+  from {
+    transform: translateY(100%);  /* Starts completely below the container */
+    opacity: 0;                   /* Optional: smoothly fades in while rising */
+  }
+  to {
+    transform: translateY(0);     /* Sits at its natural final layout position */
+    opacity: 1;
+  }
+}
+
+h2 {
+    color: rgb(227, 224, 224);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    text-align: left;
+    width: 50%;
+    float: right;
+    transition: 0.8s;
+    text-shadow: 8px 20px 50px rgb(255, 0, 0);
+    margin-top: -30px;
+   
+   
+}
+
+h2:hover {
+    font-size: 15px;
+}
+
+.in img {
+    height: 28%;
+    width:  28%;
+    border-radius: 8px;
+    margin-left: 280px;
+    margin-bottom: 100px;
+    margin-top: -100px;
+}
+
+
+/* ================================
+   MOBILE FRIENDLY
+   ================================ */
+
+@media (max-width: 768px) {
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Navigation */
+    .navbar ul {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .navbar li {
+        float: none;
+    }
+
+    .navbar a {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+
+    /* Main heading */
+    h1 {
+        float: none;
+        width: 100%;
+        font-size: 32px;
+        text-align: center;
+        margin-top: 100px;
+        padding: 0 15px;
+    }
+
+    /* Subtitle */
+    h2 {
+        float: none;
+        width: 100%;
+        text-align: center;
+        font-size: 14px;
+        margin-top: 10px;
+        padding: 0 15px;
+    }
+
+    /* Buttons */
+    .custom-button2 {
+        float: none;
+        display: block;
+        width: 80%;
+        max-width: 300px;
+        margin: 30px auto;
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    /* Images */
+    img {
+        float: none;
+        display: block;
+        width: 90%;
+        height: auto;
+        margin: 20px auto;
+        opacity: 70%;
+    }
+}
+
+
+/* Smaller phones */
+@media (max-width: 480px) {
+
+    .navbar a {
+        padding: 8px 6px;
+        font-size: 11px;
+    }
+
+    h1 {
+        font-size: 25px;
+        margin-top: 90px;
+    }
+
+    h2 {
+        font-size: 13px;
+    }
+
+    .custom-button2 {
+        width: 90%;
+        font-size: 13px;
+        margin: 25px auto;
+    }
+
+    img {
+        width: 95%;
+        margin: 15px auto;
+    }
+}
+
+
+</style>

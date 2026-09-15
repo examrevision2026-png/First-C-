@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<head>
+    <title>
+        Mercedes Benz | C-class
+    </title>
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="logo2.png">
+</head>
+<body>
+    <nav class="navbar">
+    <ul>
+       <li><a href="contact.html"> Contact</a></li>
+       <li><a href="used_cars.html"> E-Class</a></li>
+       <li><a href="index2.html"> Home</a></li>
+       
+       
+      
+    </ul>
+  </nav>
+  <div class="reveal-container">
+  <h1 class="rising-text">
+    S-Class
+  </h1>
+  </div>
+  <img src="s-classg.jpg">
+  <h2>
+    A perfect blend of modern technology, with classic design and everyday reliability with striking luxury
+  </h2>
+  <div class="para">
+  <img src="mecedes-s-class-interior-18.jpg">
+  <div class="overlay-text">
+    Mercedes Interiors
+  </div>
+</div>
+</body>
+<style>
+    .navbar ul {
+        list-style-type: none;
+        background-color: rgb(30, 31, 32);
+        width: 100%;
+        padding: 0px;
+        margin-top: 0px;
+        position: fixed;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        margin-left: -10px;
+        
+        
+
+    }
+
+    .navbar a {
+      color: rgb(240, 235, 235);
+      text-decoration: none;
+      padding: 15px;
+      display: block;
+      text-align: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-weight: bold;
+      
+    }
+
+    .navbar a:hover {
+      background-color: rgb(5, 99, 153);
+      transition: 0.1s;
+    }
+    
+    .navbar li {
+      float: left;
+      
+    }
+
+    body {
+        background-color: black;
+    }
+
+    img {
+        text-align: center;
+        height: 70%;
+        width: 70%;
+        margin-left: 230px;
+        margin-top: -50px;
+        opacity: 80%;
+
+    }
+
+    h1 {
+        text-align: center;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-size: 150px;
+        color: white;
+        margin-bottom: -40px;
+        opacity: 200%;
+        text-shadow: 20px 20px 20px whitesmoke;
+    }
+
+    .reveal-container {
+  overflow: hidden;         /* Hides the text while it is "below" the line */
+  display: inline-block;    /* Fits the box snugly around the text width */
+}
+
+/* 2. The Text Element */
+.rising-text {
+  text-align: center;
+    color: rgb(250, 219, 219);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 170px;
+  display: block;
+  margin-left: 500px;
+  text-shadow: 15px 50px 50px rgb(255, 255, 255);
+  width: 53%;
+  border-right-width: 80px;
+  border-style: solid;
+  border-color: black;
+  transition: 0.96s;
+  
+  /* Bind the animation */
+  animation: riseUp 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+
+
+/* 3. The Animation Keyframes */
+@keyframes riseUp {
+  from {
+    transform: translateY(100%);  /* Starts completely below the container */
+    opacity: 0;                   /* Optional: smoothly fades in while rising */
+  }
+  to {
+    transform: translateY(0);     /* Sits at its natural final layout position */
+    opacity: 1;
+  }
+}
+
+h2 {
+    color: rgb(153, 151, 151);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 15px;
+    text-align: center;
+    margin-top: -5px;
+    text-shadow: 2px 2px 20px rgb(112, 109, 109);
+    margin-left: 350px;
+    margin-right: 350px;
+}
+
+.para img{
+    margin-top: -10px;
+    display: block;
+    
+    
+}
+
+.para {
+    position: relative;
+    display: inline-block;
+}
+
+.overlay-text {
+  position: absolute; /* Positions text relative to the container */
+  top: 50%;           /* Moves text down 50% from the top */
+  left: 50%;          /* Moves text right 50% from the left */
+  transform: translate(-50%, -50%); /* Centers the text perfectly */
+  color: white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;     /* Text styling */
+  font-size: 60px;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Ensures legibility */
+  opacity: 80%;
+}
+
+
+/* ================================
+   MOBILE FRIENDLY
+   ================================ */
+
+@media (max-width: 768px) {
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Navigation */
+    .navbar ul {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .navbar li {
+        float: none;
+    }
+
+    .navbar a {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+
+    /* Main heading */
+    h1 {
+        float: none;
+        width: 100%;
+        font-size: 32px;
+        text-align: center;
+        margin-top: 100px;
+        padding: 0 15px;
+    }
+
+    /* Subtitle */
+    h2 {
+        float: none;
+        width: 100%;
+        text-align: center;
+        font-size: 14px;
+        margin-top: 10px;
+        padding: 0 15px;
+    }
+
+    /* Buttons */
+    .custom-button2 {
+        float: none;
+        display: block;
+        width: 80%;
+        max-width: 300px;
+        margin: 30px auto;
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    /* Images */
+    img {
+        float: none;
+        display: block;
+        width: 90%;
+        height: auto;
+        margin: 20px auto;
+        opacity: 70%;
+    }
+}
+
+
+/* Smaller phones */
+@media (max-width: 480px) {
+
+    .navbar a {
+        padding: 8px 6px;
+        font-size: 11px;
+    }
+
+    h1 {
+        font-size: 25px;
+        margin-top: 90px;
+    }
+
+    h2 {
+        font-size: 13px;
+    }
+
+    .custom-button2 {
+        width: 90%;
+        font-size: 13px;
+        margin: 25px auto;
+    }
+
+    img {
+        width: 95%;
+        margin: 15px auto;
+    }
+}
+
+
+</style>
